@@ -5,55 +5,36 @@ using UnityEngine.UI;
 
 public class StartMenu : MonoBehaviour
 {
-   
-
-   
-    public Image fadeImage;
+    public Image fadePanel;
     public float fadeDuration = 1f;
-
     public void PlayGame()
     {
-        Debug.Log("Started");
+        fadePanel.gameObject.SetActive(true);
         StartCoroutine(FadeAndLoad());
     }
-
-    public void QuitGame()
-    {
-        StartCoroutine(FadeAndQuit());
-    }
-
     IEnumerator FadeAndLoad()
     {
-        yield return StartCoroutine(FadeToBlack());
+        float t = 0;
 
-        SceneManager.LoadScene(0);
-    }
-
-    IEnumerator FadeAndQuit()
-    {
-        yield return StartCoroutine(FadeToBlack());
-
-        Application.Quit();
-
-        // For testing in the editor
-        Debug.Log("Quit Game");
-    }
-
-    IEnumerator FadeToBlack()
-    {
-        float timer = 0f;
-        Color color = fadeImage.color;
-
-        while (timer < fadeDuration)
+        while (t < fadeDuration)
         {
-            timer += Time.deltaTime;
+            t += Time.deltaTime;
 
-            color.a = Mathf.Lerp(0f, 1f, timer / fadeDuration);
-            fadeImage.color = color;
+            Color c = fadePanel.color;
+            c.a = Mathf.Lerp(0, 1, t / fadeDuration);
+            fadePanel.color = c;
 
             yield return null;
         }
+
+        SceneManager.LoadScene(0);
     }
+    public void QuitGame()
+    {
+        Debug.Log("Quit Game");
+
+        Application.Quit();
+
+    }
+
 }
-
-
