@@ -35,7 +35,7 @@ Base Game(Samson):
 
 I added a start menu with a fade out effect to make the transition into the game feel smoother. I also created a pause menu that allows players to resume the game, restart the level, or quit whenever they need to. These changes make the game easier to navigate and give players more control over their experience. I wanted to make sur ethe menus were simple and easy to use.
 
-
+Part 1: Shader-based Texturing
 
 
 
