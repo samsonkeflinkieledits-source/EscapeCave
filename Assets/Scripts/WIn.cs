@@ -8,7 +8,7 @@ public class Win : MonoBehaviour
         if (collision.gameObject.CompareTag("Player"))
         {
             Debug.Log("Player collided!");
-            SceneManager.LoadScene(2);
+            SceneManager.LoadScene(3);
         }
     }
 }
