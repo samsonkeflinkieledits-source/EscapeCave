@@ -43,3 +43,10 @@ Part 1: Shader-based Texturing
 Part 2 : Visual Effects
 
 (Samson) - I created a torch model in blender, added textures, and brought it into unity. To make it look more realistic, I added a particle system, to simulate fire and a point light to give the impression that the flames are lighting up the surrounding area. I also created two arrow decals that can be used to help guide the player through the environment or mislead them. These additions helped improve the overall look of the game and made the environment feel more detailed and complete.
+
+
+
+Reflection:
+[Reflection (1).pdf](https://github.com/user-attachments/files/35844483/Reflection.1.pdf)
+
+
