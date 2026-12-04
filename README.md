@@ -1,11 +1,13 @@
 Samson Keflinkiel - Programmer/Modeler
 Luke Vilmanis-Bakker - Level Designer, Tech Art
 
+**Project Proposal:**
+
 Project Proposal link ---> https://docs.google.com/document/d/1cgVxvhcrBarRWZ2Oo1jzlEZpVi2K_Mm8HDd8Gz7h37c/edit?tab=t.0
 
 Proposal Pitch Video --> https://www.youtube.com/watch?v=PPaMBdlobH0
 
-Project progression:
+**Project progression:**
 
 Progress Reflection --> https://docs.google.com/document/d/1D0TGUVDF7p9-0WOWuD6RfhsXshLRrOg_E0VPJCZU1uI/edit?tab=t.0
 
@@ -28,22 +30,32 @@ over time. This is done by gathering the x and z value to make the waves scroll 
 
 Luke- Normal Mapping: To the specular shader I also added the normal mapping taught in class. The normal mapping will be super useful for us since the object doesn't need to have the same lighting properties for the main view direction and we can use a point light on the object to cell shade our objects.
 
-Final:
+**Final Project:**
 
+Final Project Report Video --> https://youtu.be/SHGf6yJcQIk
 
 Base Game(Samson): 
 
 I added a start menu with a fade out effect to make the transition into the game feel smoother. I also created a pause menu that allows players to resume the game, restart the level, or quit whenever they need to. These changes make the game easier to navigate and give players more control over their experience. I wanted to make sur ethe menus were simple and easy to use.
 
+(Luke) - I created a model for the the cave, rocks and crystals in blender and exported it into unity. Since we are going for a cave environment I though of what might be in a cave and I decided the crystals would be a nice touch to the cave. 
+
 Part 1: Shader-based Texturing
 
-
+(Luke) - The water shader uses a little bit of texturing from shader graph. Importing two normal maps to create a moving caustic effect by manipulating the time values to determine how fast the each texture should move. The Rock shader uses the same normal map but lerps between two normal strength values to change the way the rock looks overtime.
 
 
 Part 2 : Visual Effects
 
 (Samson) - I created a torch model in blender, added textures, and brought it into unity. To make it look more realistic, I added a particle system, to simulate fire and a point light to give the impression that the flames are lighting up the surrounding area. I also created two arrow decals that can be used to help guide the player through the environment or mislead them. These additions helped improve the overall look of the game and made the environment feel more detailed and complete.
 
+(Luke) - The water shader uses time and velocity values to manipulate the object to give it motion. I needed to get the world position as well as the object position and use the sine function to get a wavy movement that I liked. Wave amplitude and wave speed parameters were used to change the values in the inspector. This was taken from the previous water shader I made for this updated version. The Water shader also has a Z-buffer effect where the farther below an object is in the water the darker it becomes. I thought this would be a really nice touch to the water because in real life we can see things underwater that are close to the surface but not things that are deep underwater, so I wanted to imitate that kind of effect.
+
+(Luke) - The crystal shader uses a Fresnel effect and transparency to create a holographic looking crystal effect. Some crystal are partly transparent in the real world so I wanted something that resembles that.
+
+(Luke) - The particle effects I added were for the crystals to add a little bit more glimmer to them and also some falling rock dust that would match the environment of our cave.
+
+(Luke) - To make the textures I used this noise generator - https://noisegen.bubblebirdstudio.com/ and I also used substance painter to make the crystal and rock textures.
 
 
 Reflection:
