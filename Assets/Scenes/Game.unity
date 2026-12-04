@@ -2221,6 +2221,62 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.1595158, y: 0.04680771, z: 0.37180945}
   m_Center: {x: -0.029419877, y: -0.16133021, z: 0.30563554}
+--- !u!1 &292106509
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 292106511}
+  - component: {fileID: 292106510}
+  m_Layer: 0
+  m_Name: Decal Projector (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &292106510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 292106509}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0777d029ed3dffa4692f417d4aba19ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 2100000, guid: 98a406a6820834e41939fec47a45e3dd, type: 2}
+  m_DrawDistance: 1000
+  m_FadeScale: 0.9
+  m_StartAngleFade: 180
+  m_EndAngleFade: 180
+  m_UVScale: {x: 1, y: 1}
+  m_UVBias: {x: 0, y: 0}
+  m_DecalLayerMask: 1
+  m_ScaleMode: 0
+  m_Offset: {x: -1.0393257, y: -1.6311696, z: 0.5}
+  m_Size: {x: 3.0786514, y: 4.2623396, z: 1}
+  m_FadeFactor: 1
+--- !u!4 &292106511
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 292106509}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.70708334, y: 0.0057602115, z: -0.005760213, w: 0.70708334}
+  m_LocalPosition: {x: 88.99, y: 57, z: -523.42}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: -0.933}
 --- !u!4 &296681026 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1129715468323055977, guid: d3c2d3eec4451184fba05aa9d54d8674, type: 3}
@@ -3503,6 +3559,62 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1129715468323055977, guid: d3c2d3eec4451184fba05aa9d54d8674, type: 3}
   m_PrefabInstance: {fileID: 2139652738}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &595331981
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 595331983}
+  - component: {fileID: 595331982}
+  m_Layer: 0
+  m_Name: Decal Projector
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &595331982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 595331981}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0777d029ed3dffa4692f417d4aba19ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 2100000, guid: 98a406a6820834e41939fec47a45e3dd, type: 2}
+  m_DrawDistance: 1000
+  m_FadeScale: 0.9
+  m_StartAngleFade: 180
+  m_EndAngleFade: 180
+  m_UVScale: {x: 1, y: 1}
+  m_UVBias: {x: 0, y: 0}
+  m_DecalLayerMask: 1
+  m_ScaleMode: 0
+  m_Offset: {x: -1.0393257, y: -1.6311696, z: 0.5}
+  m_Size: {x: 3.0786514, y: 4.2623396, z: 1}
+  m_FadeFactor: 1
+--- !u!4 &595331983
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 595331981}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.6590367, y: -0.25626287, z: 0.25626284, w: 0.65903676}
+  m_LocalPosition: {x: 98.93, y: 91.73, z: -512.42}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 42.497}
 --- !u!1 &601525221
 GameObject:
   m_ObjectHideFlags: 0
@@ -21812,3 +21924,5 @@ SceneRoots:
   - {fileID: 1321331200}
   - {fileID: 1503754017}
   - {fileID: 1728137481}
+  - {fileID: 595331983}
+  - {fileID: 292106511}
