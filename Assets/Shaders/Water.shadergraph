@@ -76,9 +76,6 @@
             "m_Id": "2c213b61262c441db4cc6fd199484604"
         },
         {
-            "m_Id": "ae2dd8a50aa6495091ce2eefc671fcf8"
-        },
-        {
             "m_Id": "482d11dcb14047af88f86d55e63cd727"
         },
         {
@@ -137,9 +134,6 @@
         },
         {
             "m_Id": "ef43f80197954861a4a0497410e340ba"
-        },
-        {
-            "m_Id": "62676eeed4e940c8be8ca37d34aac946"
         },
         {
             "m_Id": "570605448c1c4741ae861ae9b1821c51"
@@ -248,6 +242,9 @@
         },
         {
             "m_Id": "5b7f331c2f58465e9d2f92198e3d5095"
+        },
+        {
+            "m_Id": "eca07bbfdfc642ffa34069857a56547e"
         }
     ],
     "m_GroupDatas": [],
@@ -473,20 +470,6 @@
             "m_InputSlot": {
                 "m_Node": {
                     "m_Id": "ec433b56ec4b43de9950e66c41e20370"
-                },
-                "m_SlotId": 0
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "62676eeed4e940c8be8ca37d34aac946"
-                },
-                "m_SlotId": 0
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "ae2dd8a50aa6495091ce2eefc671fcf8"
                 },
                 "m_SlotId": 0
             }
@@ -1040,9 +1023,6 @@
                 "m_Id": "2c213b61262c441db4cc6fd199484604"
             },
             {
-                "m_Id": "ae2dd8a50aa6495091ce2eefc671fcf8"
-            },
-            {
                 "m_Id": "482d11dcb14047af88f86d55e63cd727"
             },
             {
@@ -1056,6 +1036,9 @@
             },
             {
                 "m_Id": "8ef3cd00d0d64ccb803c0d84aba94c84"
+            },
+            {
+                "m_Id": "eca07bbfdfc642ffa34069857a56547e"
             }
         ]
     },
@@ -3493,42 +3476,6 @@
 
 {
     "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.PropertyNode",
-    "m_ObjectId": "62676eeed4e940c8be8ca37d34aac946",
-    "m_Group": {
-        "m_Id": ""
-    },
-    "m_Name": "Property",
-    "m_DrawState": {
-        "m_Expanded": true,
-        "m_Position": {
-            "serializedVersion": "2",
-            "x": -301.0,
-            "y": 555.0,
-            "width": 105.0,
-            "height": 34.0
-        }
-    },
-    "m_Slots": [
-        {
-            "m_Id": "6c9d4e9f92d84a0482271e5c8ce64080"
-        }
-    ],
-    "synonyms": [],
-    "m_Precision": 0,
-    "m_PreviewExpanded": true,
-    "m_DismissedVersion": 0,
-    "m_PreviewMode": 0,
-    "m_CustomColors": {
-        "m_SerializableColors": []
-    },
-    "m_Property": {
-        "m_Id": "c2d32d1043874cfb8e8cd98093d55764"
-    }
-}
-
-{
-    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.DynamicVectorMaterialSlot",
     "m_ObjectId": "64727c6ea2e9410993e5db773698d542",
     "m_Id": 2,
@@ -3609,21 +3556,6 @@
     "m_CustomColors": {
         "m_SerializableColors": []
     }
-}
-
-{
-    "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
-    "m_ObjectId": "6c9d4e9f92d84a0482271e5c8ce64080",
-    "m_Id": 0,
-    "m_DisplayName": "Metal",
-    "m_SlotType": 1,
-    "m_Hidden": false,
-    "m_ShaderOutputName": "Out",
-    "m_StageCapability": 3,
-    "m_Value": 0.0,
-    "m_DefaultValue": 0.0,
-    "m_Labels": []
 }
 
 {
@@ -3770,21 +3702,6 @@
     "m_Hidden": false,
     "m_ShaderOutputName": "Sine Time",
     "m_StageCapability": 3,
-    "m_Value": 0.0,
-    "m_DefaultValue": 0.0,
-    "m_Labels": []
-}
-
-{
-    "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
-    "m_ObjectId": "7789e730bb4c480e8a86c2c8c17a51e0",
-    "m_Id": 0,
-    "m_DisplayName": "Metallic",
-    "m_SlotType": 0,
-    "m_Hidden": false,
-    "m_ShaderOutputName": "Metallic",
-    "m_StageCapability": 2,
     "m_Value": 0.0,
     "m_DefaultValue": 0.0,
     "m_Labels": []
@@ -4090,6 +4007,36 @@
         "e31": 0.0,
         "e32": 0.0,
         "e33": 1.0
+    }
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.ColorRGBMaterialSlot",
+    "m_ObjectId": "847f2ea272a74b5c8ed8bca1deb2d9ff",
+    "m_Id": 0,
+    "m_DisplayName": "Specular Color",
+    "m_SlotType": 0,
+    "m_Hidden": false,
+    "m_ShaderOutputName": "Specular",
+    "m_StageCapability": 2,
+    "m_Value": {
+        "x": 0.4565682113170624,
+        "y": 0.5660377740859985,
+        "z": 0.559984564781189
+    },
+    "m_DefaultValue": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5
+    },
+    "m_Labels": [],
+    "m_ColorMode": 0,
+    "m_DefaultColor": {
+        "r": 0.5,
+        "g": 0.5,
+        "b": 0.5,
+        "a": 1.0
     }
 }
 
@@ -5067,40 +5014,6 @@
 
 {
     "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.BlockNode",
-    "m_ObjectId": "ae2dd8a50aa6495091ce2eefc671fcf8",
-    "m_Group": {
-        "m_Id": ""
-    },
-    "m_Name": "SurfaceDescription.Metallic",
-    "m_DrawState": {
-        "m_Expanded": true,
-        "m_Position": {
-            "serializedVersion": "2",
-            "x": 0.0,
-            "y": 0.0,
-            "width": 0.0,
-            "height": 0.0
-        }
-    },
-    "m_Slots": [
-        {
-            "m_Id": "7789e730bb4c480e8a86c2c8c17a51e0"
-        }
-    ],
-    "synonyms": [],
-    "m_Precision": 0,
-    "m_PreviewExpanded": true,
-    "m_DismissedVersion": 0,
-    "m_PreviewMode": 0,
-    "m_CustomColors": {
-        "m_SerializableColors": []
-    },
-    "m_SerializedDescriptor": "SurfaceDescription.Metallic"
-}
-
-{
-    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.AddNode",
     "m_ObjectId": "ae3e2dedb5634bb6a166aaee4de864e7",
     "m_Group": {
@@ -5453,7 +5366,7 @@
     "m_SGVersion": 2,
     "m_Type": "UnityEditor.Rendering.Universal.ShaderGraph.UniversalLitSubTarget",
     "m_ObjectId": "bc98c55e246746869d69b58881f89473",
-    "m_WorkflowMode": 1,
+    "m_WorkflowMode": 0,
     "m_NormalDropOffSpace": 0,
     "m_ClearCoat": false,
     "m_BlendModePreserveSpecular": true
@@ -6964,6 +6877,40 @@
     "m_CustomColors": {
         "m_SerializableColors": []
     }
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.BlockNode",
+    "m_ObjectId": "eca07bbfdfc642ffa34069857a56547e",
+    "m_Group": {
+        "m_Id": ""
+    },
+    "m_Name": "SurfaceDescription.Specular",
+    "m_DrawState": {
+        "m_Expanded": true,
+        "m_Position": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+        }
+    },
+    "m_Slots": [
+        {
+            "m_Id": "847f2ea272a74b5c8ed8bca1deb2d9ff"
+        }
+    ],
+    "synonyms": [],
+    "m_Precision": 0,
+    "m_PreviewExpanded": true,
+    "m_DismissedVersion": 0,
+    "m_PreviewMode": 0,
+    "m_CustomColors": {
+        "m_SerializableColors": []
+    },
+    "m_SerializedDescriptor": "SurfaceDescription.Specular"
 }
 
 {
